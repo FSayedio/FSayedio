@@ -213,7 +213,7 @@ def slide_three():
 def main():
     assets = Path(__file__).resolve().parent.parent / "assets"
     assets.mkdir(exist_ok=True)
-    for name, content in {"banner.svg": banner(), "slide-1.svg": slide_one(), "slide-2.svg": slide_two(), "slide-3.svg": slide_three()}.items():
+    for name, content in {"banner-v2.svg": banner(), "slide-1.svg": slide_one(), "slide-2.svg": slide_two(), "slide-3.svg": slide_three()}.items():
         (assets / name).write_text(content, encoding="utf-8")
         print(f"wrote assets/{name}")
 

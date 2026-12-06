@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/banner.svg" width="840" alt="Farhan Sayed. I build small tools that make networks and systems easier to see.">
+  <img src="assets/banner-v2.svg" width="840" alt="Farhan Sayed. I build small tools that make networks and systems easier to see.">
 </p>
-
-I'm a network analyst at Etisalat UAE, where I've worked in network operations since 2021. I hold a Bachelor of Computer Science from the University of Wollongong in Dubai.
 
 What happened on the network in the last ten seconds? That's harder to answer than it should be. In my own time I build small open-source tools that answer it.
 
