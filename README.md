@@ -30,12 +30,9 @@ My other projects follow the same three rules. They're listed below.
 
 ## What I work with
 
-These are the things I use often enough to explain and debug.
-
-| Area | Day to day |
+| Where | Tools |
 | --- | --- |
-| Networks | TCP/IP, DNS and HTTP troubleshooting, packet and flow analysis, Wireshark, tcpdump |
-| Automation | Python, Bash, pytest, packaging for PyPI |
-| Platforms | Linux, Docker, Kubernetes, PostgreSQL, Grafana, GitHub Actions |
+| At work, every day | TCP/IP, DNS and HTTP troubleshooting, packet and flow analysis, Wireshark, tcpdump, Python |
+| In my own projects | Linux, Bash, Docker, Kubernetes, PostgreSQL, Grafana, GitHub Actions, pytest, packaging for PyPI |
 
 Find me on [LinkedIn](https://www.linkedin.com/in/farhansayed98).
